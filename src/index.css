@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #C5A059;
+  --color-primary-hover: #d4af37;
+  --color-bg-dark: #121212;
+  --color-card-bg: #1E1E1E;
+  --color-text-main: #FFFFFF;
+  --color-text-muted: #A0A0A0;
+  --color-border-dark: #333333;
+  --color-input-bg: #252525;
+}
+
+body {
+  background-color: var(--color-bg-dark);
+  color: var(--color-text-main);
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+  overflow-x: hidden;
+}
